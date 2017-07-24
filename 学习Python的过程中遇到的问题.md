@@ -1,1 +1,1 @@
-* [关于数字的有限和无限问题](https://stackoverflow.com/questions/5438745/python-nan-and-inf-values)
+* Mon Jul 24 2017 23:16:48 GMT+0800 (CST) [关于数字的有限和无限问题](https://stackoverflow.com/questions/5438745/python-nan-and-inf-values)
