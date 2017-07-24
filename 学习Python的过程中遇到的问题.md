@@ -1,0 +1,1 @@
+* [关于数字的有限和无限问题](https://stackoverflow.com/questions/5438745/python-nan-and-inf-values)
