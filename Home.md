@@ -4,3 +4,4 @@ Welcome to the python3-tutorial wiki!
 
 一些学习的网站：
 * [http://pythoncentral.io](http://pythoncentral.io/)
+* [https://www.programiz.com/python-programming](https://www.programiz.com/python-programming)
