@@ -3,4 +3,4 @@ Welcome to the python3-tutorial wiki!
 [http://www.informit.com/articles/article.aspx?p=1849069](http://www.informit.com/articles/article.aspx?p=1849069)
 
 一些学习的网站：
-* [http://pythoncentral.io/](http://pythoncentral.io/)
+* [http://pythoncentral.io](http://pythoncentral.io/)
