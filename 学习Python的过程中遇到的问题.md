@@ -1,4 +1,5 @@
 
+* `Sun Aug 06 2017 12:42:34 GMT+0800 (CST)` 关于Python变量的作用域的问题[Python nonlocal statement](https://stackoverflow.com/questions/1261875/python-nonlocal-statement)
 * `Sun Aug 06 2017 01:21:10 GMT+0800 (CST)` 关于Python使用`list`的`index`方法查找元素，当查找的元素不存在的时候的处理方法[Best way to handle list.index(might-not-exist) in python?](https://stackoverflow.com/questions/2132718/best-way-to-handle-list-indexmight-not-exist-in-python)和[Python index of item in list without error?](https://stackoverflow.com/questions/13160564/python-index-of-item-in-list-without-error)
 * `Sun Aug 06 2017 00:22:38 GMT+0800 (CST)` 关于Python的变量[Python variable declaration](https://stackoverflow.com/questions/11007627/python-variable-declaration)
 * `Thu Aug 03 2017 22:19:22 GMT+0800 (CST)` 关于Python为什么没有`++`和`--`运算符[Why are there no ++ and --​ operators in Python?](https://stackoverflow.com/questions/3654830/why-are-there-no-and-operators-in-python)
