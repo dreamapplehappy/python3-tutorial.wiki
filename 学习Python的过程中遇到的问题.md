@@ -1,4 +1,5 @@
 
+* `Mon Aug 07 2017 23:16:42 GMT+0800 (CST)` 关于Python的闭包问题以及`lambda`[What do (lambda) function closures capture?](https://stackoverflow.com/questions/2295290/what-do-lambda-function-closures-capture)
 * `Sun Aug 06 2017 15:21:38 GMT+0800 (CST)` 关于Python的三目运算符[Does Python have a ternary conditional operator?](https://stackoverflow.com/questions/394809/does-python-have-a-ternary-conditional-operator)
 * `Sun Aug 06 2017 12:42:34 GMT+0800 (CST)` 关于Python变量的作用域的问题[Python nonlocal statement](https://stackoverflow.com/questions/1261875/python-nonlocal-statement)
 * `Sun Aug 06 2017 01:21:10 GMT+0800 (CST)` 关于Python使用`list`的`index`方法查找元素，当查找的元素不存在的时候的处理方法[Best way to handle list.index(might-not-exist) in python?](https://stackoverflow.com/questions/2132718/best-way-to-handle-list-indexmight-not-exist-in-python)和[Python index of item in list without error?](https://stackoverflow.com/questions/13160564/python-index-of-item-in-list-without-error)
