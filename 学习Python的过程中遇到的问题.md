@@ -1,4 +1,8 @@
 
+
+
+
+* `Tue Aug 15 2017 11:44:05 GMT+0800 (CST)` 关于Python的`functools.wraps`的问题[What does functools.wraps do?](https://stackoverflow.com/questions/308999/what-does-functools-wraps-do)
 * `Mon Aug 07 2017 23:16:42 GMT+0800 (CST)` 关于Python闭包以及`lambda`的问题[What do (lambda) function closures capture?](https://stackoverflow.com/questions/2295290/what-do-lambda-function-closures-capture)
 * `Sun Aug 06 2017 15:21:38 GMT+0800 (CST)` 关于Python的三目运算符[Does Python have a ternary conditional operator?](https://stackoverflow.com/questions/394809/does-python-have-a-ternary-conditional-operator)
 * `Sun Aug 06 2017 12:42:34 GMT+0800 (CST)` 关于Python变量的作用域的问题[Python nonlocal statement](https://stackoverflow.com/questions/1261875/python-nonlocal-statement)
